@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Agentic-AI-Architect/02-langgraph/react-pattern/concept.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "concept"
+              "title": "README"
             }
           }
         ]
@@ -185,6 +185,8 @@
   },
   "active": "de9fc4cdbf7b10dc",
   "lastOpenFiles": [
+    "Agentic-AI-Architect/02-langgraph/react-pattern/concept.md",
+    "README.md",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_093731.png",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_093502.png",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_092904.png",
@@ -196,7 +198,6 @@
     "requirements.txt",
     "Agentic-AI-Architect/requirements.txt",
     "Agentic-AI-Architect/02-langgraph/react-pattern/code/01-tool-calling-agent.py",
-    "Agentic-AI-Architect/02-langgraph/react-pattern/concept.md",
     "Agentic-AI-Architect/02-langgraph/react-pattern",
     "Agentic-AI-Architect/02-langgraph/react-pattern/code"
   ]
