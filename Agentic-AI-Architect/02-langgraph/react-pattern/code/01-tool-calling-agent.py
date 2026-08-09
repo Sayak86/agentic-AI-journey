@@ -72,6 +72,4 @@ while True:
         else:
             print(f"{msg_type}: {msg.content}")
 
-print(f"MessageState: {response['messages'][-1].content}")
-
 
