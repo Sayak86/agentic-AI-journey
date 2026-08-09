@@ -52,24 +52,28 @@ builder.add_conditional_edges("tool_calling_llm",
 builder.add_edge("tool_node", "tool_calling_llm")
 
 graph = builder.compile()
-save_graph_diagram(graph)
-# Unit Tests
-print("Chat started! Type 'quit' to exit.\n")
-
-while True:
-    user_input = input("User: ")
-    if user_input.lower() == "quit":
-        print("Exiting...")
-        break
-    response = graph.invoke({"messages": [{"role": "user", "content": user_input}]})
-    for msg in response["messages"]:
-        msg_type = msg.__class__.__name__
-    
-        if hasattr(msg, 'tool_calls') and msg.tool_calls:
-            print(f"🤖 {msg_type}: [Calling tool] {msg.tool_calls}")
-        elif msg_type == "ToolMessage":
-            print(f"🔧 {msg_type} ({msg.name}): {msg.content}")
-        else:
-            print(f"{msg_type}: {msg.content}")
 
 
+
+
+if __name__ == "__main__":
+    # Save the graph diagram when the script is run directly
+    save_graph_diagram(graph)
+    print("Chat started! Type 'quit' to exit.\n")
+    while True:
+        user_input = input("User: ")
+        if user_input.lower() == "quit":
+            print("Exiting...")
+            break
+        response = graph.invoke({"messages": [{"role": "user", "content": user_input}]})
+        for msg in response["messages"]:
+            msg_type = msg.__class__.__name__
+            msg.pretty_print()
+            """
+            if hasattr(msg, 'tool_calls') and msg.tool_calls:
+                print(f"🤖 {msg_type}: [Calling tool] {msg.tool_calls}")
+            elif msg_type == "ToolMessage":
+                print(f"🔧 {msg_type} ({msg.name}): {msg.content}")
+            else:
+                print(f"{msg_type}: {msg.content}")
+            """

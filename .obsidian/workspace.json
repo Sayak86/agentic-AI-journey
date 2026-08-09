@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "e3e4862afe3ecc8d",
+        "id": "f4d94c36f0b474d0",
         "type": "tabs",
         "children": [
           {
-            "id": "de9fc4cdbf7b10dc",
+            "id": "9ffc498c962b0d46",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Agentic-AI-Architect/02-langgraph/memory/concept.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "concept"
+            }
+          },
+          {
+            "id": "238d6848624467d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Agentic-AI-Architect/02-langgraph/memory/concept.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "concept"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -41,7 +56,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -180,25 +197,39 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "de9fc4cdbf7b10dc",
+  "active": "238d6848624467d0",
   "lastOpenFiles": [
+    "Agentic-AI-Architect/02-langgraph/memory/images/Drawing 2026-08-08 18.51.58.excalidraw.md",
+    "Agentic-AI-Architect/02-langgraph/memory/concept.md",
+    "Agentic-AI-Architect/02-langgraph/memory/images/Untitled.canvas",
+    "Agentic-AI-Architect/02-langgraph/memory/images",
     "Agentic-AI-Architect/02-langgraph/react-pattern/concept.md",
-    "README.md",
+    "Agentic-AI-Architect/_Templates/concept.md",
+    "Agentic-AI-Architect/02-langgraph/memory/Untitled.md",
+    "Untitled.md",
+    "Agentic-AI-Architect/Untitled.md",
+    "Untitled 1.md",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_093731.png",
+    "README.md",
+    "Agentic-AI-Architect/02-langgraph/react-pattern/code/__pycache__/01-tool-calling-agent.cpython-314.pyc",
+    "Agentic-AI-Architect/02-langgraph/react-pattern/code/__pycache__",
+    "langgraph.json",
+    "lsnggraph.json",
+    "Agentic-AI-Architect/02-langgraph/react-pattern/code/lsnggraph.json",
+    "Daily Wise Plan.md",
+    "Agentic-AI-Architect/02-langgraph/memory/code/01-multiple-graph-invoke.py",
+    "Agentic-AI-Architect/02-langgraph/memory/code",
+    "Agentic-AI-Architect/02-langgraph/react-pattern/code/01-tool-calling-agent.py",
+    "Agentic-AI-Architect/02-langgraph/react-pattern/images",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_093502.png",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_092904.png",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_092824.png",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_092623.png",
     "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_092310.png",
-    "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_091817.png",
-    "Agentic-AI-Architect/02-langgraph/react-pattern/images",
-    "requirements.txt",
-    "Agentic-AI-Architect/requirements.txt",
-    "Agentic-AI-Architect/02-langgraph/react-pattern/code/01-tool-calling-agent.py",
-    "Agentic-AI-Architect/02-langgraph/react-pattern",
-    "Agentic-AI-Architect/02-langgraph/react-pattern/code"
+    "Agentic-AI-Architect/02-langgraph/react-pattern/images/__main___20260714_091817.png"
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "react_agent": "./Agentic-AI-Architect/02-langgraph/react-pattern/code/01-tool-calling-agent.py:graph"
+  },
+  "env": ".env"
+}
